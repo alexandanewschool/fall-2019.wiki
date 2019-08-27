@@ -1,7 +1,7 @@
 Welcome to the Web Fundamentals for Journalists (Fall 2019) Wiki!
 
 **SLIDES**
-TK
+* TK
 
 **Other Resources**
 * [How to upload files on Github](https://blog.github.com/2016-02-18-upload-files-to-your-repositories/) 
