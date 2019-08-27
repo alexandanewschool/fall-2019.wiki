@@ -7,6 +7,6 @@ Welcome to the Web Fundamentals for Journalists (Fall 2019) Wiki!
 * [How to upload files on Github](https://blog.github.com/2016-02-18-upload-files-to-your-repositories/) 
 * Code Academy has great tutorials [here](https://www.codecademy.com/learn).
 
-HTML
+**HTML**
 * [HTML Tags Reference List](http://htmldog.com/references/html/tags/)
 * [HTML Character Entity Reference Chart](https://dev.w3.org/html5/html-author/charref)
