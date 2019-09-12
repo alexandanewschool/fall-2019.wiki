@@ -2,6 +2,7 @@ Welcome to the Web Fundamentals for Journalists (Fall 2019) Wiki!
 
 **SLIDES**
 * [Class 2: Git/Github and HTML](https://docs.google.com/presentation/d/1VvELYuDlHUvkyaX_aaNP-o2NfOUaM29NhmxCoxDw8S8/edit?usp=sharing) 
+* [Class 3: HTML](https://docs.google.com/presentation/d/1n1Lltx4sXy317bkatTwIhw_ZDxJRxkdplM45_9jbPh4/edit?usp=sharing) 
 
 **Other Resources**
 * [How to upload files on Github](https://blog.github.com/2016-02-18-upload-files-to-your-repositories/) 
