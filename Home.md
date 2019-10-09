@@ -5,6 +5,7 @@ Welcome to the Web Fundamentals for Journalists (Fall 2019) Wiki!
 * [HTML](https://docs.google.com/presentation/d/1n1Lltx4sXy317bkatTwIhw_ZDxJRxkdplM45_9jbPh4/edit?usp=sharing) 
 * [CSS Part 1](https://docs.google.com/presentation/d/1Cg_02O5OpwvaErPwON_mpUZO2rzdioHj_4RFlcgWkOc/edit?usp=sharing) 
 * [CSS Part 2](https://docs.google.com/presentation/d/1iojGJB5f6pSnkotOEWJTJi-8bcjErEUyrweKL1EXWSo/edit?usp=sharing)
+* [Responsive Design Using CSS](https://docs.google.com/presentation/d/1jRVjR5D9CK_py6VXjofOVkAHQ9ctbfS9tQwvr5xNfek/edit?usp=sharing)
 
 **Other Resources**
 * [How to upload files on Github](https://blog.github.com/2016-02-18-upload-files-to-your-repositories/) 
