@@ -9,6 +9,7 @@ Welcome to the Web Fundamentals for Journalists (Fall 2019) Wiki!
 * [CSS Frameworks](https://docs.google.com/presentation/d/1G2t4KO5XtlJ7SsML99ctLYUqfaZQyI5hGq9n-FIDdCc/edit?usp=sharing)
 * [Beginner Javascript](https://docs.google.com/presentation/d/1aSV6XEAEu_jkUvnX4z2RtmJEMtHEs8zw4Dbb3TLC7Ww/edit?usp=sharing) 
 * [Advanced Javascript](https://docs.google.com/presentation/d/1NcxR1Ngq-jt1evJn3Ic_rUyMB0eRReweNOxIcq9oHjg/edit?usp=sharing) 
+* [jQuery](https://docs.google.com/presentation/d/1icMXcpYihx-lMt-LSIyR8PJmGQcGMm5Z30YDCj2z_eo/edit?usp=sharing) 
 
 **Other Resources**
 * [How to upload files on Github](https://blog.github.com/2016-02-18-upload-files-to-your-repositories/) 
