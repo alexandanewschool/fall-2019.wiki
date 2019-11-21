@@ -11,6 +11,7 @@ Welcome to the Web Fundamentals for Journalists (Fall 2019) Wiki!
 * [Advanced Javascript](https://docs.google.com/presentation/d/1NcxR1Ngq-jt1evJn3Ic_rUyMB0eRReweNOxIcq9oHjg/edit?usp=sharing) 
 * [jQuery](https://docs.google.com/presentation/d/1icMXcpYihx-lMt-LSIyR8PJmGQcGMm5Z30YDCj2z_eo/edit?usp=sharing) 
 * [Wireframing](https://docs.google.com/presentation/d/137vC7v8yXfXak4By52saTBsTeghDpQPzNLEpZ71H_i0/edit?usp=sharing) 
+* [Charts](https://docs.google.com/presentation/d/1EDXPCYap_S0GrHniqGVbfFb8NHRuzSHEMyjdjvFZRoo/edit?usp=sharing)
 
 **Other Resources**
 * [How to upload files on Github](https://blog.github.com/2016-02-18-upload-files-to-your-repositories/) 
